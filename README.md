@@ -23,7 +23,6 @@ This guide shows how to extract the correct **ISH firmware** from Windows and en
 | Automatic tablet mode (keyboard/touchpad disabled when flipped) | ✅ | Works perfectly |
 | Accelerometer & screen orientation | ✅ | Detected by `iio-sensor-proxy` |
 | Ambient light sensor | ✅ | Adjusts brightness dynamically |
-| Audio output | 🚧 | Still under development (related to ALC298 amp init) |
 
 ---
 
